@@ -1,0 +1,1 @@
+A box shifting machine is an equipment designed to efficiently move the boxes from one location to another  typically in a warehouse or manufacturing environment  It is typically to increase the productivity and reduce labor costs by automating the process of moving boxes
