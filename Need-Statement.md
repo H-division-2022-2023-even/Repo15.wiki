@@ -1,0 +1,1 @@
+A small scale gift factory wants a box shifting machine to shift the gift wrapped boxes only due to increase in demand of delivery of gifts and less working staff.Thus they need a semi automatic box-shifter .
