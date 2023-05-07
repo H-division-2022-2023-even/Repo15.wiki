@@ -70,7 +70,7 @@ Sl.No | Constraints
 03 | Machine should shift at least four boxes  per minute.
 04 | one or two kg gift box should be shifted.
 05 | Machine should shift 2 boxes at a time.
-06 | The machine should work for 1 HRS continuously.
+06 | The machine should work for 1 HR continuously.
 07 | Machine should be durable for 8 to 10 uses.
 08 | It must be made up of non-toxic material.
 09 | Cost of the machine should be within Rs-4000
@@ -79,7 +79,7 @@ Sl.No | Constraints
 </body>
 </html>
 ### Problem definition version 1.2
-Design a semi-automatic box shifting machine, which is able to do accurate and maintain safety of box shifting process, it should be portable and user friendly.Machine must not exceed the volume of 3 cubic feets , should be able to shift atleast 4 boxes per minute, budget to build should not exceed Rs. 4000 rs and it should work for 1 hours continuously.
+Design a semi-automatic box shifting machine, which is able to do accurate and maintain safety of box shifting process, it should be portable and user friendly.Machine must not exceed the volume of 3 cubic feets , should be able to shift atleast 4 boxes per minute, budget to build should not exceed Rs. 4000 rs and it should work for 1 hour continuously.
 
 
 ### 1.5 Establish Functions
@@ -99,5 +99,7 @@ Sl.No | Functions
 <!--EndFragment-->
 </body>
 </html>
- ### Problem definition version 1.3
+### Problem definition version 1.2 :-
+
+
 Design a semi-automatic box shifting  machine, which is able to do accurate and maintain safety of box shifting  process, it should be portable and user-friendly. Machine must not exceed the volume of 3 cubic feet, should be able to shift at least four box  per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hrs continuously. Machine should indicate the user after shifting process is completed and should not do shifting in case if box is not gift wrapped .(Detect the wrapping of the boxes.)
