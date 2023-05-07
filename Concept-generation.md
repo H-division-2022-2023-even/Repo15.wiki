@@ -1,5 +1,6 @@
  
-   ***LIST OF FUNCTIONS**
+   List of functions
+   --
 
 
 
@@ -15,7 +16,10 @@
 
 
 ------------------------------------------------------------------
-*Function Tree
+
+
+  Function tree
+-- 
 
 ![image](https://user-images.githubusercontent.com/130581821/236676513-72cb7a51-3a77-4175-9ebd-88e1701db047.png)
 
