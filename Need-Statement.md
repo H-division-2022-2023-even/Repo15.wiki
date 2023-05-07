@@ -1,7 +1,8 @@
 ### Need statement
 
-A small scale gift factory wants a box shifting machine to shift the gift wrapped boxes only due to increase in demand of delivery of gifts and less working staff.Thus they need a semi automatic box-shifter .
---------------------------------------------------------------------
+A small scale gift factory wants a box shifting machine to shift the gift wrapped boxes only due to increase in demand of delivery of gifts and less working staff.Thus they need a semi automatic box-shifting machine
+
+
 
 
   | Questions | Answers | Objective | Function | Constraint
@@ -50,12 +51,9 @@ Sl.No | Objectives
 03 | Machine should be safe for boxes.
 04 | Machine should be User-friendly.
 
-<!--EndFragment-->
-</body>
-</html>
-       
-### problem definition 1.1
+
 Problem definition version 1.1 :-
+--
 Design a semi-automatic box shifting machine, which is able to do accurate and safe  process,it should be portable and user-friendly
 
 ### 1.4 Identify constraints
@@ -75,10 +73,9 @@ Sl.No | Constraints
 08 | It must be made up of non-toxic material.
 09 | Cost of the machine should be within Rs-4000
 
-<!--EndFragment-->
-</body>
-</html>
-### Problem definition version 1.2
+
+ Problem definition version 1.2
+ --
 Design a semi-automatic box shifting machine, which is able to do accurate and maintain safety of box shifting process, it should be portable and user friendly.Machine must not exceed the volume of 3 cubic feets , should be able to shift atleast 4 boxes per minute, budget to build should not exceed Rs. 4000 rs and it should work for 1 hour continuously.
 
 
@@ -96,10 +93,8 @@ Sl.No | Functions
 05 | Detect the box
 06 | Hold Box safely.
 
-<!--EndFragment-->
-</body>
-</html>
-### Problem definition version 1.2 :-
 
+ Problem definition version 1.2 :-
+ --
 
 Design a semi-automatic box shifting  machine, which is able to do accurate and maintain safety of box shifting  process, it should be portable and user-friendly. Machine must not exceed the volume of 3 cubic feet, should be able to shift at least four box  per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hrs continuously. Machine should indicate the user after shifting process is completed and should not do shifting in case if box is not gift wrapped .(Detect the wrapping of the boxes.)
