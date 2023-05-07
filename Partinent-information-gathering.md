@@ -3,6 +3,6 @@
 |sl.No| Electrical Components|Mechanical Components|Mechanism|Links| 
 |-----|----------------------|---------------------|---------|-----|
 |1|Sensors,Actuators,Motors,microchips,|conveyer belt,loading platforms|        | 
-|2|Motor controller,Limit switches,Power supply|rollers,pulleys|       ||
-|3|Relay,control panel|chains,sprockets,guide rails|      ||
-|4|Circuit breakers,Wiring and Connectors|Lifting mechanics,Support frames|  |    |
+|2|Motor controller,Limit switches,Power supply|rollers,pulleys|       ||       |
+|3|Linkages,control system,dc motor,bearings| frames,chains ,box support  | A four-bar linkage also called a four-bar is the simplest movable closed linkage It consists of four bodies, called bars or links connected to four joints. Generally, the joints parallel planes and the assembly is called a planar four- bar linkk if the linkage has four hinged joints with axes angled to intersect in a single point, then the links move on concentric spheres and the assembly is called sperical four- bar linkage. Bennett's linkage is a spatial four-bar linkage with hinged joints that have their axes angled in a particular way that  makes the system movable   |https://youtu.be/pZob-NEuJx4|
+|4|motors,motor starters,sensors,control panel|conveyor beltor roller,pulley,bearings,gearboxes,idlers,chutes    |Conveyor System:A transport framework is a typical bit of mechanical taking care of gear that moves materials starting with one area then onto the next. Transports are particularly helpful in applications including the transportation of substantial or massive materials. Transport frameworks permit brisk and effective transportation for a wide assortment of materials,which make them exceptionally well known in the material taking care of and bundling businesses.Numerous sorts of passing on frameworks are accessible, and are utilized by different needs of various ventures  |https://youtu.be/5FiOQArdfjM|
