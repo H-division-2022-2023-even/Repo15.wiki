@@ -86,3 +86,8 @@ Insulated Tape |   | 1
 # 7.4 Flow chart
  Flow chart for shifting subsystem
  -
+![WhatsApp Image 2023-05-31 at 1 38 24 PM](https://github.com/H-division-2022-2023-even/Repo15/assets/130632062/df9955a1-5098-4fe2-b32a-54f4ef6b5e70)
+
+ Flow chart for sorting subsystem
+ -
+![WhatsApp Image 2023-05-31 at 1 42 40 PM](https://github.com/H-division-2022-2023-even/Repo15/assets/130632062/e3415af8-f285-4bc8-b07e-4b2cb7ec21f9)
