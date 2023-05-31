@@ -80,3 +80,9 @@ L clamps | 2inches | 4
 Wooden Bars | 40(200*20mm) | 4
 Aluminum square pipe | 12*12mm | 4
 Insulated Tape |   | 1
+
+
+
+# 7.4 Flow chart
+ Flow chart for shifting subsystem
+ -
