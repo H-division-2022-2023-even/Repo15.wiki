@@ -30,6 +30,9 @@
 
 
 # 7.2 CIRCUIT DIAGRAM
+![Fantastic Blorr-Kup](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/4e32f36a-f33b-4937-895b-548e76d2f235)
+
+![Fantastic Snicket](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/bfe540c5-bfd8-49ab-a4bb-68ef74a2e4dc)
 
 
 
