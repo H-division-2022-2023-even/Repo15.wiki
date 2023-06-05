@@ -1,5 +1,20 @@
 # 7.1 3D MODELING
 ## 
+ 
+ 3D model of stopper:
+ -
+![WhatsApp Image 2023-06-05 at 13 38 53](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/4ad42b27-e32b-4bc3-91d4-dabe8f8e7329)
+
+
+
+ 3D model of integrated box shifting machine:
+ -
+![WhatsApp Image 2023-06-05 at 13 38 54](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/b71ff4a3-23d9-406f-ba00-ee7a12030e09)
+
+
+
+
+![WhatsApp Image 2023-06-05 at 13 38 54](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/f0945c23-f268-4023-b132-b0ce3d575263)
 
 
 
@@ -76,7 +91,7 @@ LED lights | red,blue,green | 3
 Single strand wire |   | 1 packet
 Fevicol |   | 1
 Fevibond |   | 1
-Nylon rod |   | 2
+Nylon rod | diameter:5mm  | 2
 Jumper wries | male to female | 15
 Jumper wries | male to male | 15
 L clamps | 2inches | 4
@@ -89,8 +104,14 @@ Insulated Tape |   | 1
 # 7.4 Flow chart
  Flow chart for shifting subsystem
  -
-![WhatsApp Image 2023-05-31 at 1 38 24 PM](https://github.com/H-division-2022-2023-even/Repo15/assets/130632062/df9955a1-5098-4fe2-b32a-54f4ef6b5e70)
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/77821d06-f0e3-4243-8b95-84e6875a20d0)
+
 
  Flow chart for sorting subsystem
  -
-![WhatsApp Image 2023-05-31 at 1 42 40 PM](https://github.com/H-division-2022-2023-even/Repo15/assets/130632062/e3415af8-f285-4bc8-b07e-4b2cb7ec21f9)
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/4c43536b-50c9-4585-9d36-96ef5b8743da)
+  
+
+
+
+ 
