@@ -9,6 +9,8 @@
 ![WhatsApp Image 2023-06-05 at 14 54 57](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/a7223bed-2915-4edf-9d18-48c4290c7516)
  
 
+![WhatsApp Image 2023-06-05 at 14 54 58](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/e7cf54a2-34ce-4ce7-861c-49685f42ec1f)
+
 
  3D model of stopper:
  -
