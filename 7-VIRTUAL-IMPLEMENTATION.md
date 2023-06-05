@@ -16,7 +16,7 @@
 
 
 
- 3D model of integrated box shifting machine:
+ 3D model of integrated parts of box shifting machine:
  -
 ![WhatsApp Image 2023-06-05 at 13 38 54](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/b71ff4a3-23d9-406f-ba00-ee7a12030e09)
 
