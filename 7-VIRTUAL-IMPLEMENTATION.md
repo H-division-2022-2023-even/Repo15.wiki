@@ -1,6 +1,15 @@
 # 7.1 3D MODELING
 ## 
  
+3D model of conveyor part
+-
+![WhatsApp Image 2023-06-05 at 14 54 56](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/57f5d4a5-4f16-4b04-b50b-b55ecefc0148)
+
+
+![WhatsApp Image 2023-06-05 at 14 54 57](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/a7223bed-2915-4edf-9d18-48c4290c7516)
+ 
+
+
  3D model of stopper:
  -
 ![WhatsApp Image 2023-06-05 at 13 38 53](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/4ad42b27-e32b-4bc3-91d4-dabe8f8e7329)
