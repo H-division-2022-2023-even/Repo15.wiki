@@ -97,7 +97,7 @@ Acrilic sheet | 6mm (180*950mm) | 2
 Foam sheet | 4mm | 2
 Nuts and Bolts | L=15mm and D=4mm | 10
 Washers | 8mm and 4mm | 10
-Wood | 20(800*20mm )| 1
+Wood | 20(800*20mm )| 4
 Jeans | 2000mm | 1
 LED lights | red,blue,green | 3
 Single strand wire |   | 1 packet
