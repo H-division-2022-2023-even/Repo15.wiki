@@ -128,5 +128,92 @@ Insulated Tape |   | 1
   
 
 
+# Motor sizing  
+
+motor sizing for DC motor
+-
+
+Volume of below box = l * b * h
+                   =(4 * 20 * 30 )
+                   = 2400cm^3 = 9600cm^3
+
+
+
+Volume of Acrylic sheet = (l * b * h)
+                        = (15 * 10 * 0.6)
+                          = 90 * 2
+                         = 180 cm^3
+
+Volume of middle portion = l * b * h
+                          = (8.5 * 60 * 0.6)
+                          = 306 cm^3
+
+
+Mass of wood stand = Density of wood * volume of below surface 
+                    = 1.18 * 180 + 306
+                    = 573.48g = 0.573kg
+
+so Force = m * g
+         = 14.4 * 9.81
+         = 141.12 N
+
+
+Force = m * g * 0.4
+      = 0.573 * 9.81 * 0.4
+      = 2.24616 N 
+   
+Torque= r * F 
+      = 0.3 * 2.24616
+      = 0.6738Nm
+
+Stall  Torque = T * factor of safety/g
+             = 0.6738 * 1.5 / 9.81
+              = 10.306 kg-cm
+ 
+therefore, the required DC motor side shaft 10 rpm DC motor
+
+
+
+
+Motor sizing for servo motor
+-
+
+Volume = (l*b*h)
+ = 4*15*0.4
+ = 24 cm^3
+
+Mass = Density * volume
+= 1.18 * 24
+= 28.32g = 0.028kg
+
+F= m * g
+= 0.028 * 9.8
+= 0.274N
+
+Torque = r * F
+= 15 * 0.27
+= 4.2Nm
+
+Stall Torque = T * factor of safety / g
+= 4.2 * 1.5 * 9.81
+= 0.6422 kg-cm = rpm
+ 
+
+therefore, the required servo motor  rpm
+
+
+
+Adaptor sizing 
+-
+ 
+|Sl.no| Components name | Quantity | Current Required | Voltage required |
+|-----|-----------------|----------|------------------|------------------| 
+| 1 | Dc motor | 1 | | |
+| 2 | servo motor | | |
+| 3 | Aurdino | | |
+
+
+    
+
 
  
