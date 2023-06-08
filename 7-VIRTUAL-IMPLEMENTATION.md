@@ -130,7 +130,7 @@ Insulated Tape |   | 1
   
 
 
-# Motor sizing  
+#7.5 Motor sizing  
 
 motor sizing for DC motor
 -
