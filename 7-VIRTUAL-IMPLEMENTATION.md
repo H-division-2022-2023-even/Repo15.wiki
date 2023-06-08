@@ -210,10 +210,32 @@ Battery sizing
  
 |Sl.no| Components name | Quantity | Current Required | Voltage required |
 |-----|-----------------|----------|------------------|------------------| 
-| 1 | Dc motor | 1 | |12V|
+| 1 | Dc motor | 1 |1A |12V|
 | 2 | servo motor | 3 | 650mA | 5V |
 | 3 | Aurdino | 1 | 100mA | 5V-12V |
     
+  
+Adapter sizing
+-
 
+Dc motor current required is = 1A
+
+factor of safety = 1.2 
+
+total current = 1.2 * 1A
+
+              = 1.2 A @12v
+
+
+
+
+
+servo motor current required is (for 1 servo) = 650 mA
+
+factor of safety = 1.2
+
+total current = 1.2 * 650mA
+
+              =780 mA @5v
 
  
