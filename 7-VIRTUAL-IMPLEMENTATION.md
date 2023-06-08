@@ -172,7 +172,7 @@ Stall  Torque = T * factor of safety/g
              = 0.6738 * 1.5 / 9.81
               = 10.306 kg-cm
  
-therefore, the required DC motor side shaft 60 rpm DC motor
+therefore, the required DC motor side shaft 10 rpm DC motor
 
 
 
