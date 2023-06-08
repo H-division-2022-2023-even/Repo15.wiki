@@ -124,7 +124,7 @@ Insulated Tape |   | 1
 
  Flow chart for sorting subsystem
  -
-![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/4c43536b-50c9-4585-9d36-96ef5b8743da)
+  
   
 
 
@@ -196,23 +196,21 @@ Torque = r * F
 
 Stall Torque = T * factor of safety / g
 = 4.2 * 1.5 * 9.81
-= 0.6422 kg-cm = rpm
+= 0.6422 kg-cm 
  
 
-therefore, the required servo motor  rpm
+therefore, the required servo motor  is tower Pro SG-90 
 
 
 
-Adaptor sizing 
+Battery sizing 
 -
  
 |Sl.no| Components name | Quantity | Current Required | Voltage required |
 |-----|-----------------|----------|------------------|------------------| 
-| 1 | Dc motor | 1 | | |
-| 2 | servo motor | | |
-| 3 | Aurdino | | |
-
-
+| 1 | Dc motor | 1 | |12V|
+| 2 | servo motor | 3 | 650mA | 5V |
+| 3 | Aurdino | 1 | 100mA | 5V-12V |
     
 
 
