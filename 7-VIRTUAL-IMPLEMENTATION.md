@@ -124,7 +124,9 @@ Insulated Tape |   | 1
 
  Flow chart for sorting subsystem
  -
-  
+ 
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130587227/c710c073-8464-497f-b8d0-a67e89fa9c49)
+ 
   
 
 
@@ -170,7 +172,7 @@ Stall  Torque = T * factor of safety/g
              = 0.6738 * 1.5 / 9.81
               = 10.306 kg-cm
  
-therefore, the required DC motor side shaft 10 rpm DC motor
+therefore, the required DC motor side shaft 60 rpm DC motor
 
 
 
