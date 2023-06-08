@@ -226,24 +226,14 @@ Battery sizing
 Adapter sizing
 -
 
-Dc motor current required is = 300mA
-
-factor of safety = 1.2 
-
-total current = 
-
-              
-
-
-
-
+Dc motor current required is = 300mA 
 
 servo motor current required is (for 1 servo) = 650 mA
 
 factor of safety = 1.2
 
-total current = 1.2 * 650mA
+total current = 650 + 300 * 3
 
-              =780 mA @5v
-
- 
+               =2850 * 1.2
+                
+                = 3420 mA  
