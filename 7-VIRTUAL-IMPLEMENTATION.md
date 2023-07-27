@@ -55,10 +55,18 @@
 
 
 
-# 7.2 CIRCUIT DIAGRAM
+# 7.2 CIRCUIT DIAGRAM OF INDIVIDUAL PARTS
 
+
+
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/10f73329-7f6c-4de6-8204-3d360a3fc33c)
 
 ![Fantastic Snicket](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/bfe540c5-bfd8-49ab-a4bb-68ef74a2e4dc)
+
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/c4832006-1de4-4890-91bc-74307c33cc7d)
+# CIRUIT DIAGRAM OF FULL SYSTEM
+![image](https://github.com/H-division-2022-2023-even/Repo15/assets/130581821/6ffe0994-d911-46e7-977b-004931e618aa)
+
 
 
 
